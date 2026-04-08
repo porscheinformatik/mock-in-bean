@@ -1,2 +1,1 @@
-org.springframework.test.context.TestExecutionListener = \
-    com.teketik.test.mockinbean.MockInBeanTestExecutionListener
+org.springframework.test.context.TestExecutionListener=com.porscheinformatik.test.mockinbean.MockInBeanTestExecutionListener
