@@ -1,0 +1,10 @@
+target/
+
+# IDE files
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.ipr
+*.iws
